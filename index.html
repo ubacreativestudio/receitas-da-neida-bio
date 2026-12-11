@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Receitas da Neida — Receitas fáceis que viram renda</title>
+<meta name="description" content="Neida Alencar ensina mulheres a fazer receitas variadas, fáceis e lucrativas para vender de casa e gerar renda extra ou principal. Pães, bolos, doces, salgados e precificação.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Receitas da Neida — Receitas fáceis que viram renda">
+<meta property="og:description" content="Receitas variadas, fáceis e lucrativas para vender de casa. Aprenda com Neida Alencar, 29 anos de prática.">
+<meta property="og:image" content="https://receitas-da-neida-bio.vercel.app/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Receitas da Neida","slogan":"Receitas fáceis que viram renda","founder":{"@type":"Person","name":"Neida Alencar"},"sameAs":["https://www.instagram.com/receitasdaneida/"],"description":"Neida Alencar ensina mulheres a fazer receitas variadas, fáceis e lucrativas para vender de casa e gerar renda."}
+</script>
+<style>
+:root{--marrom:#3B2314;--dourado:#E9B949;--creme:#FAF3E7;--terracota:#C05621;--verde:#4F7A54;--creme2:#F3E7D3}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--creme);color:var(--marrom);overflow-x:hidden}
+h1,h2,h3{font-family:'Fraunces',serif;line-height:1.08}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(250,243,231,.96);border-bottom:2px solid var(--dourado)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;max-width:1120px;margin:0 auto}
+.header-in img{height:52px;width:auto}
+.btn{display:inline-block;background:var(--terracota);color:#fff;font-weight:800;text-decoration:none;padding:15px 26px;border-radius:999px;transition:transform .25s,box-shadow .25s;box-shadow:0 8px 20px rgba(192,86,33,.35);text-align:center}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(192,86,33,.45)}
+.btn-small{padding:11px 20px;font-size:.92rem;white-space:nowrap}
+.btn-verde{background:var(--verde);box-shadow:0 8px 20px rgba(79,122,84,.4)}
+.hero{background:linear-gradient(160deg,var(--marrom) 55%,#54331d);color:var(--creme);padding:56px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.kicker{color:var(--dourado);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;margin-bottom:16px}
+.hero h1{font-size:clamp(2.3rem,5.4vw,3.9rem);font-weight:900}
+.hero h1 em{color:var(--dourado);font-style:normal}
+.hero p.sub{font-size:1.13rem;line-height:1.65;margin:20px 0 28px;color:#f0e2cd}
+.hero .note{margin-top:14px;font-size:.92rem;color:#d9c6a8}
+.hero-img{border-radius:26px;overflow:hidden;border:4px solid var(--dourado);transform:rotate(1.5deg);box-shadow:0 24px 50px rgba(0,0,0,.45)}
+.hero-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1}
+.marquee{background:var(--dourado);color:var(--marrom);overflow:hidden;padding:13px 0;font-family:'Fraunces',serif;font-weight:900;font-size:1.05rem;white-space:nowrap}
+.marquee-track{display:inline-block;animation:rola 26s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes rola{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:72px 0}
+.sec-kicker{color:var(--terracota);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin-bottom:12px}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:900;margin-bottom:16px}
+.lead{font-size:1.08rem;line-height:1.7;max-width:720px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+.card{background:#fff;border-radius:20px;padding:28px 24px;border:1px solid var(--creme2);box-shadow:0 10px 26px rgba(59,35,20,.08);transition:transform .3s}
+.card:hover{transform:translateY(-6px)}
+.card .ico{width:54px;height:54px;border-radius:50%;background:var(--creme2);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.card h3{font-size:1.25rem;margin-bottom:10px}
+.card p{line-height:1.6;color:#5b4230}
+.aprende{background:var(--marrom);color:var(--creme)}
+.aprende .lead{color:#e8d8bf}
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+.cat{background:#4a2d1a;border-radius:20px;overflow:hidden;transition:transform .3s}
+.cat:hover{transform:translateY(-6px)}
+.cat .ph{overflow:hidden}
+.cat .ph img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
+.cat:hover .ph img{transform:scale(1.07)}
+.cat .tx{padding:22px}
+.cat h3{color:var(--dourado);font-size:1.3rem;margin-bottom:8px}
+.cat p{line-height:1.6;color:#e8d8bf}
+.neida-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.neida-foto{border-radius:26px;overflow:hidden;border:4px solid var(--verde);transform:rotate(-1.5deg);box-shadow:0 20px 44px rgba(59,35,20,.25)}
+.neida-foto img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.selos{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.selo{background:var(--verde);color:#fff;font-weight:700;font-size:.88rem;padding:8px 16px;border-radius:999px}
+.selo.alt{background:var(--terracota)}
+.como{background:var(--creme2)}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+.passo{background:var(--creme);border-radius:20px;padding:28px 24px}
+.passo .num{font-family:'Fraunces',serif;font-weight:900;font-size:2.2rem;color:var(--terracota)}
+.passo h3{margin:8px 0 10px;font-size:1.2rem}
+.passo p{line-height:1.6;color:#5b4230}
+.final{background:linear-gradient(150deg,var(--verde),#3c6142);color:#fff;text-align:center}
+.final h2{color:#fff}
+.final .lead{margin:0 auto 30px;color:#e6f0e4}
+footer{background:var(--marrom);color:#d9c6a8;padding:34px 0;text-align:center}
+footer .pill{display:inline-block;background:var(--creme);border-radius:16px;padding:10px 22px;margin-bottom:16px}
+footer .pill img{height:56px;width:auto}
+footer p{font-size:.92rem;line-height:1.7}
+footer a{color:var(--dourado);text-decoration:none;font-weight:700}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.on{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee-track{animation:none}html{scroll-behavior:auto}}
+@media(max-width:820px){
+ .hero-grid,.neida-grid{grid-template-columns:1fr}
+ .cards,.cat-grid,.passos{grid-template-columns:1fr}
+ section{padding:52px 0}
+ .hero{padding:40px 0 48px}
+ .header-in img{height:42px}
+ .btn{display:block;width:100%}
+ .btn-small{display:inline-block;width:auto}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="header-in">
+    <img src="img/logo-horizontal.png" alt="Receitas da Neida — Receitas fáceis que viram renda">
+    <a class="btn btn-small" href="https://www.instagram.com/receitasdaneida/" target="_blank" rel="noopener">Seguir no Instagram</a>
+  </div>
+</header>
+
+<!-- HERO / oferta futura entra aqui -->
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal on">
+      <p class="kicker">Receitas da Neida</p>
+      <h1>Receitas fáceis que <em>viram renda</em></h1>
+      <p class="sub">A Neida Alencar ensina mulheres a fazer receitas variadas, gostosas e lucrativas para vender de casa — e transformar a própria cozinha em renda extra ou até na renda principal da família.</p>
+      <a class="btn" href="https://www.instagram.com/receitasdaneida/" target="_blank" rel="noopener">Quero aprender com a Neida</a>
+      <p class="note">Receitas novas, dicas de venda e bastidores todos os dias no Instagram.</p>
+    </div>
+    <div class="hero-img reveal on d1">
+      <img src="img/hero-paes.webp" alt="Pães caseiros dourados feitos para vender">
+    </div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true">
+  <span class="marquee-track">PÃES CASEIROS • BOLOS PARA VENDER • DOCES LUCRATIVOS • SALGADOS • PRECIFICAÇÃO • RENDA DE CASA • PÃES CASEIROS • BOLOS PARA VENDER • DOCES LUCRATIVOS • SALGADOS • PRECIFICAÇÃO • RENDA DE CASA •&nbsp;</span>
+</div>
+
+<section>
+  <div class="wrap">
+    <p class="sec-kicker reveal">Para quem é</p>
+    <h2 class="reveal">Você já sabe cozinhar.<br>Falta transformar isso em renda.</h2>
+    <p class="lead reveal">Muita mulher tem o talento nas mãos, mas trava na hora de vender: a receita nem sempre dá certo, o preço sai errado e o lucro some. Aqui você aprende o caminho completo — receita testada, custo calculado e cliente comprando de novo.</p>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C05621" stroke-width="2.2" stroke-linecap="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
+        <h3>Renda extra de verdade</h3>
+        <p>Receitas pensadas para vender: ingrediente acessível, preparo simples e margem que compensa o seu tempo.</p>
+      </div>
+      <div class="card reveal d1">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4F7A54" stroke-width="2.2" stroke-linecap="round"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg></div>
+        <h3>De casa, no seu ritmo</h3>
+        <p>Sem loja, sem funcionário e sem sair de casa. Você produz na sua cozinha e vende para a vizinhança, o trabalho e as encomendas.</p>
+      </div>
+      <div class="card reveal d2">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#3B2314" stroke-width="2.2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+        <h3>Receita que dá certo</h3>
+        <p>Nada de receita genérica da internet. São preparos testados por quem vive disso há 29 anos, explicados passo a passo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIAS / futura oferta, bônus e order bumps entram nesta área -->
+<section class="aprende">
+  <div class="wrap">
+    <p class="sec-kicker reveal" style="color:var(--dourado)">O que você aprende aqui</p>
+    <h2 class="reveal">Não é só pão.<br>É um cardápio inteiro para vender.</h2>
+    <p class="lead reveal">O pão é a porta de entrada. Mas quem vive de comida feita em casa precisa de variedade para o cliente voltar toda semana.</p>
+    <div class="cat-grid">
+      <div class="cat reveal">
+        <div class="ph"><img src="img/cat-paes.webp" alt="Pão caseiro fatiado, macio e dourado" loading="lazy"></div>
+        <div class="tx"><h3>Pães caseiros</h3><p>O clássico que vende todo dia: pão macio, crescendo de primeira, com custo baixo e saída garantida.</p></div>
+      </div>
+      <div class="cat reveal d1">
+        <div class="ph"><img src="img/cat-bolos.webp" alt="Bolo caseiro para vender por encomenda" loading="lazy"></div>
+        <div class="tx"><h3>Bolos para encomenda</h3><p>Bolos de festa e do dia a dia que valorizam o seu trabalho e enchem a agenda de pedidos.</p></div>
+      </div>
+      <div class="cat reveal d2">
+        <div class="ph"><img src="img/cat-doces.webp" alt="Doces no pote prontos para vender" loading="lazy"></div>
+        <div class="tx"><h3>Doces para vender</h3><p>Doces no pote, pudins e sobremesas com apresentação profissional e preço que dá lucro.</p></div>
+      </div>
+      <div class="cat reveal">
+        <div class="ph"><img src="img/maos-massa.webp" alt="Mãos sovando massa de salgado caseiro" loading="lazy"></div>
+        <div class="tx"><h3>Salgados lucrativos</h3><p>Salgados para festas, lanches e encomendas — produção que escala conforme a procura cresce.</p></div>
+      </div>
+      <div class="cat reveal d1">
+        <div class="ph"><img src="img/utensilios.webp" alt="Utensílios de cozinha organizados para produzir" loading="lazy"></div>
+        <div class="tx"><h3>Precificação sem prejuízo</h3><p>Quanto cobrar de verdade: custo dos ingredientes, seu tempo e a margem certa em cada receita.</p></div>
+      </div>
+      <div class="cat reveal d2">
+        <div class="ph"><img src="img/hero-paes.webp" alt="Produção caseira pronta para entrega" loading="lazy"></div>
+        <div class="tx"><h3>Venda e encomendas</h3><p>Como apresentar, divulgar e organizar os pedidos para vender toda semana, sem depender da sorte.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap neida-grid">
+    <div class="neida-foto reveal">
+      <img src="img/neida.webp" alt="Neida Alencar finalizando um bolo na cozinha" loading="lazy">
+    </div>
+    <div class="reveal d1">
+      <p class="sec-kicker">Quem é a Neida</p>
+      <h2>29 anos de prática,<br>ensinando sem enrolação</h2>
+      <p class="lead">Neida Alencar construiu a vida com a própria cozinha. São 29 anos testando, errando, ajustando e vendendo — até cada receita ficar fácil de fazer e boa de vender.</p>
+      <p class="lead" style="margin-top:14px">Hoje ela ensina outras mulheres a fazer o mesmo caminho: começar com o que tem em casa, acertar a receita, precificar direito e ver a renda entrar todo mês.</p>
+      <div class="selos">
+        <span class="selo">29 anos de prática</span>
+        <span class="selo alt">Receitas testadas</span>
+        <span class="selo">Foco em renda</span>
+      </div>
+      <a class="btn btn-verde" href="https://www.instagram.com/receitasdaneida/" target="_blank" rel="noopener">Conhecer a Neida no Instagram</a>
+    </div>
+  </div>
+</section>
+
+<section class="como">
+  <div class="wrap">
+    <p class="sec-kicker reveal">Como acompanhar</p>
+    <h2 class="reveal">Comece hoje, de graça, pelo Instagram</h2>
+    <div class="passos">
+      <div class="passo reveal">
+        <div class="num">01</div>
+        <h3>Siga o perfil</h3>
+        <p>Todos os dias tem receita, dica de venda e bastidor de produção no @receitasdaneida.</p>
+      </div>
+      <div class="passo reveal d1">
+        <div class="num">02</div>
+        <h3>Teste uma receita</h3>
+        <p>Escolha uma receita simples, faça em casa e sinta a diferença de um preparo bem explicado.</p>
+      </div>
+      <div class="passo reveal d2">
+        <div class="num">03</div>
+        <h3>Comece a vender</h3>
+        <p>Com a receita certa e o preço certo, suas primeiras encomendas viram renda de verdade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2 class="reveal">Sua cozinha pode ser<br>sua fonte de renda</h2>
+    <p class="lead reveal">Siga a Receitas da Neida e aprenda, receita por receita, a transformar o que você já sabe fazer em dinheiro todo mês.</p>
+    <a class="btn reveal" href="https://www.instagram.com/receitasdaneida/" target="_blank" rel="noopener">Seguir @receitasdaneida</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="pill"><img src="img/logo-horizontal.png" alt="Receitas da Neida"></div>
+    <p>RECEITAS DA NEIDA • <a href="https://www.instagram.com/receitasdaneida/" target="_blank" rel="noopener">@receitasdaneida</a></p>
+    <p>Receitas fáceis que viram renda</p>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal:not(.on)').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
