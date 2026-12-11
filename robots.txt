@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /blog/_template/
+Sitemap: https://receitas-da-neida-bio.vercel.app/sitemap.xml
