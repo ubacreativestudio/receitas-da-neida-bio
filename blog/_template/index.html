@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{TÍTULO DO ARTIGO}} | Receitas da Neida</title>
+<meta name="description" content="{{DESCRIÇÃO SEO}}">
+<link rel="canonical" href="https://receitas-da-neida-bio.vercel.app/blog/{{slug}}/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{TÍTULO DO ARTIGO}} | Receitas da Neida">
+<meta property="og:description" content="{{DESCRIÇÃO SEO}}">
+<meta property="og:url" content="https://receitas-da-neida-bio.vercel.app/blog/{{slug}}/">
+<meta property="og:image" content="https://receitas-da-neida-bio.vercel.app/blog/img/{{slug}}-og.jpg">
+<meta name="robots" content="noindex">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/blog/blog.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "{{TÍTULO}}"}</script>
+</head>
+<body>
+<header><div class="header-in">
+<a href="/"><img class="logo" src="/img/logo-horizontal.png" alt="Receitas da Neida — Receitas fáceis que viram renda"></a>
+<nav><a href="/">Início</a><a href="/blog/">Blog</a><a class="btn btn-small hide-mobile" href="https://www.instagram.com/receitasdaneida/" target="_blank" rel="noopener">Seguir no Instagram</a></nav>
+</div></header>
+
+<!-- TEMPLATE DE ARTIGO — copie esta pasta para /blog/<slug>/index.html e troque os {{...}}.
+Regras: resposta direta primeiro; capa real + og:image própria; custo/precificação só com número real da Neida;
+erro + "o certo"; 2-3 links internos; CTA único Instagram; Neida no máximo 1 foto; sem preço/depoimento inventado. -->
+<main><div class="article-wrap">
+<nav class="breadcrumb"><a href="/">Início</a> › <a href="/blog/">Blog</a> › {{CATEGORIA}}</nav>
+<div class="article-head"><span class="tag">{{CATEGORIA}}</span><h1>{{TÍTULO}}</h1>
+<p class="meta">Por Neida Alencar • {{TEMPO}} min de leitura</p></div>
+<div class="answer"><strong>Resposta direta:</strong> {{RESPOSTA EM 2-3 FRASES}}</div>
+<figure style="margin-top:28px"><div class="cover"><img src="/blog/img/{{slug}}.webp" alt="{{ALT DA CAPA REAL}}"></div>
+<figcaption class="caption">{{LEGENDA DA FOTO REAL}}</figcaption></figure>
+<div class="prose"><p>{{ABERTURA NA VOZ DA NEIDA}}</p><h2>{{SUBTÍTULO}}</h2><p>{{CORPO}}</p>
+<div class="erro"><h3>O erro: {{ERRO COMUM}}</h3><p>{{EXPLICAÇÃO}}</p>
+<div class="certo"><strong>O certo:</strong> {{CORREÇÃO}}</div></div>
+<!-- BLOCO CUSTO/PRECIFICAÇÃO: só com números reais confirmados pela Neida. -->
+<p>Leia também <a href="/blog/{{slug-relacionado}}/">artigo relacionado</a> e a <a href="/">página principal</a>.</p></div>
+<div class="signature"><img src="/img/neida.webp" alt="Neida Alencar finalizando um bolo na cozinha">
+<div><h3>Neida Alencar</h3><p>29 anos de prática ensinando mulheres a fazer receitas variadas, fáceis e lucrativas para vender de casa.</p></div></div>
+</div></main>
+
+<section class="final"><div class="wrap">
+<h2 class="reveal">Sua cozinha pode ser<br>sua fonte de renda</h2>
+<p class="lead reveal">Siga a Receitas da Neida e aprenda, receita por receita, a transformar o que você já sabe fazer em dinheiro todo mês.</p>
+<a class="btn reveal" href="https://www.instagram.com/receitasdaneida/" target="_blank" rel="noopener">Seguir @receitasdaneida</a>
+</div></section>
+<footer><div class="wrap">
+<div class="pill"><img src="/img/logo-horizontal.png" alt="Receitas da Neida"></div>
+<p><a href="/">Início</a> • <a href="/blog/">Blog</a> • <a href="https://www.instagram.com/receitasdaneida/" target="_blank" rel="noopener">@receitasdaneida</a></p>
+<p>RECEITAS DA NEIDA • Receitas fáceis que viram renda</p>
+</div></footer>
+<script src="/blog/blog.js"></script>
+</body></html>
